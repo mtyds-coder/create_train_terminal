@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ " B ", "PSP", " B " ],
+  "key": {
+    "B": { "item": "create:brass_sheet" },
+    "P": { "item": "create:precision_mechanism" },
+    "S": { "item": "create:schedule" }
+  },
+  "result": { "id": "create_train_terminal:train_terminal", "count": 1 }
+}

@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.mtycreate.traintterminal.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "TrainMapManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,41 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="create:train_terminal"
+authors="MTYCreate"
+logoFile="icon.png"
+description='''
+车次终端 —— 给机械动力的列车时刻表加上可编辑的「车次」。
+Train Terminal - editable train numbers (车次) for Create's train schedule system.
+'''
+
+# ---------------- Mixin ----------------
+[[mixins]]
+    config="${mod_id}.mixins.json"
+
+# ---------------- Dependencies ----------------
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="create"
+    type="required"
+    versionRange="[6.0.10,6.1.0)"
+    ordering="AFTER"
+    side="BOTH"
